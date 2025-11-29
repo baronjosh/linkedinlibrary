@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn Library</title>
+  <link rel="icon" type="image/jpeg" href="images/LL%20favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>LinkedIn Library</h1>
+      <p class="subtitle">Queue your best 26 posts and stay on schedule.</p>
+    </div>
+    <div class="header-status" id="status-message" aria-live="polite"></div>
+  </header>
+
+  <main class="app-shell">
+    <section class="next-post-card">
+      <div>
+        <p class="eyebrow">Next up</p>
+        <h2 id="next-post-title">Loading...</h2>
+        <p id="next-post-date" class="muted"></p>
+      </div>
+      <button id="copy-next-button" class="primary">Copy next post</button>
+    </section>
+
+    <section class="layout">
+      <aside class="post-list" aria-label="Post library">
+        <div class="list-header">
+          <h3>Posts</h3>
+          <div class="list-actions">
+            <button id="new-post-button" class="secondary small">New post</button>
+          </div>
+          <p class="muted" id="post-count-label">0 items</p>
+        </div>
+        <div id="post-list" class="list-items"></div>
+      </aside>
+
+      <section class="post-detail" aria-label="Selected post">
+        <div class="detail-meta">
+          <div>
+            <p class="eyebrow">Selected</p>
+            <h3 id="selected-title">Choose a post</h3>
+            <p id="selected-last-posted" class="muted"></p>
+          </div>
+          <div class="detail-actions">
+            <button id="delete-button" class="danger secondary">Delete</button>
+            <button id="copy-button" class="secondary">Copy</button>
+            <button id="mark-button" class="primary">Mark as posted</button>
+          </div>
+        </div>
+        <div class="editor-wrapper">
+          <label class="muted" for="post-editor">Edit before posting:</label>
+          <textarea id="post-editor" class="post-body" aria-label="Post content" placeholder="Select a post to edit..." disabled></textarea>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
